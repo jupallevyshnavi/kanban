@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Kanban backend (no database needed)",
+      "request": "launch",
+      "mainClass": "com.kanban.KanbanApplication",
+      "projectName": "kanban-backend",
+      "args": "--spring.profiles.active=local"
+    }
+  ]
+}

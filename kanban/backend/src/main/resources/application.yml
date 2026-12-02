@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/kanban}
+    username: ${DB_USER:kanban}
+    password: ${DB_PASSWORD:kanban}
+  jpa:
+    hibernate:
+      ddl-auto: update   # use Flyway migrations in production
+    open-in-view: false
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-this-secret-change-this-secret-32bytes}
+    expiry-minutes: 1440
+  cors:
+    origins: ${CORS_ORIGINS:http://localhost:5173}
+server:
+  error:
+    include-message: always
